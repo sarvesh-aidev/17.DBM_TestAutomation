@@ -1,4 +1,0 @@
-Specification ID: SPEC_006
-Alert Message: VIÐVÖRUN: Athugaðu færibreyturnar!
-Date: 02112025
-Total Screenshots: 27

@@ -15,7 +15,7 @@ languages = [
     'Irish', 'Maltese', 'Luxembourgish', 'Icelandic'
 ]
 
-# Alert messages in different languages (matching the application)
+# Alert messages in different languages - COMPLETE TRANSLATIONS FOR ALL 27 LANGUAGES
 alert_translations = {
     'English': [
         'ALERT: Check your parameters!',
@@ -34,7 +34,7 @@ alert_translations = {
         'WARNUNG: Motortemperatur hoch!',
         'KRITISCH: Niedriger Kraftstoffstand erkannt!',
         'VORSICHT: Batteriespannung kritisch!',
-        'HINWEIS: Wartung erforderlich!',
+        'HINWEIS: Servicewartung erforderlich!',
         'GEFAHR: Hohe Drehzahl - Geschwindigkeit reduzieren!',
         'INFO: System arbeitet normal',
         'DRINGEND: Sofortige Aufmerksamkeit erforderlich!',
@@ -46,11 +46,11 @@ alert_translations = {
         'AVERTISSEMENT: Température moteur élevée!',
         'CRITIQUE: Niveau de carburant faible détecté!',
         'ATTENTION: Tension de batterie critique!',
-        'AVIS: Maintenance requise!',
-        'DANGER: RPM élevé - Réduire la vitesse!',
+        'AVIS: Entretien de service requis!',
+        'DANGER: Régime élevé - Réduire la vitesse!',
         'INFO: Système fonctionne normalement',
         'URGENT: Attention immédiate nécessaire!',
-        'ERREUR: Dysfonctionnement système détecté!',
+        'ERREUR: Dysfonctionnement du système détecté!',
         'RAPPEL: Inspection régulière due!'
     ],
     'Spanish': [
@@ -58,43 +58,43 @@ alert_translations = {
         '¡ADVERTENCIA: Temperatura del motor alta!',
         '¡CRÍTICO: Nivel bajo de combustible detectado!',
         '¡PRECAUCIÓN: Voltaje de batería crítico!',
-        '¡AVISO: Mantenimiento requerido!',
-        '¡PELIGRO: RPM alto - ¡Reduzca la velocidad!',
-        'INFO: Sistema operando normalmente',
-        '¡URGENTE: ¡Atención inmediata necesaria!',
-        '¡ERROR: ¡Mal funcionamiento del sistema detectado!',
-        '¡RECORDATORIO: ¡Inspección regular vencida!'
+        '¡AVISO: Mantenimiento de servicio requerido!',
+        '¡PELIGRO: RPM altas - ¡Reduzca velocidad!',
+        'INFO: Sistema funcionando normalmente',
+        '¡URGENTE: Atención inmediata necesaria!',
+        '¡ERROR: Mal funcionamiento del sistema detectado!',
+        '¡RECORDATORIO: Inspección regular vencida!'
     ],
     'Italian': [
         'AVVISO: Controlla i tuoi parametri!',
         'ATTENZIONE: Temperatura motore alta!',
         'CRITICO: Livello carburante basso rilevato!',
         'CAUTELA: Tensione batteria critica!',
-        'NOTA: Manutenzione richiesta!',
-        'PERICOLO: RPM alto - Ridurre velocità!',
-        'INFO: Sistema funziona normalmente',
+        'NOTIFICA: Manutenzione di servizio richiesta!',
+        'PERICOLO: Giri motore elevati - Ridurre velocità!',
+        'INFO: Sistema in funzione normale',
         'URGENTE: Attenzione immediata necessaria!',
         'ERRORE: Malfunzionamento sistema rilevato!',
-        'PROMEMORIA: Ispezione regolare dovuta!'
+        'PROMEMORIA: Ispezione regolare scaduta!'
     ],
     'Portuguese': [
         'ALERTA: Verifique seus parâmetros!',
         'AVISO: Temperatura do motor alta!',
         'CRÍTICO: Nível baixo de combustível detectado!',
         'CUIDADO: Tensão da bateria crítica!',
-        'AVISO: Manutenção necessária!',
-        'PERIGO: RPM alto - Reduza a velocidade!',
+        'AVISO: Manutenção de serviço necessária!',
+        'PERIGO: RPM alta - Reduza velocidade!',
         'INFO: Sistema operando normalmente',
         'URGENTE: Atenção imediata necessária!',
         'ERRO: Mau funcionamento do sistema detectado!',
-        'LEMBRETE: Inspeção regular devida!'
+        'LEMBRETE: Inspeção regular vencida!'
     ],
     'Dutch': [
         'WAARSCHUWING: Controleer uw parameters!',
         'WAARSCHUWING: Motortemperatuur hoog!',
         'KRITIEK: Laag brandstofniveau gedetecteerd!',
-        'LET OP: Batterijspanning kritiek!',
-        'KENNISGEVING: Onderhoud vereist!',
+        'VOORZICHTIG: Batterijspanning kritiek!',
+        'KENNISGEVING: Service-onderhoud vereist!',
         'GEVAAR: Hoog toerental - Verlaag snelheid!',
         'INFO: Systeem werkt normaal',
         'URGENT: Onmiddellijke aandacht vereist!',
@@ -105,44 +105,243 @@ alert_translations = {
         'ALARM: Sprawdź swoje parametry!',
         'OSTRZEŻENIE: Wysoka temperatura silnika!',
         'KRYTYCZNE: Wykryto niski poziom paliwa!',
-        'UWAGA: Krytyczne napięcie baterii!',
-        'UWAGA: Wymagana konserwacja!',
+        'UWAGA: Napięcie akumulatora krytyczne!',
+        'INFORMACJA: Wymagana konserwacja serwisowa!',
         'NIEBEZPIECZEŃSTWO: Wysokie obroty - Zmniejsz prędkość!',
         'INFO: System działa normalnie',
         'PILNE: Wymagana natychmiastowa uwaga!',
         'BŁĄD: Wykryto usterkę systemu!',
-        'PRZYPOMNIENIE: Regularna inspekcja należna!'
+        'PRZYPOMNIENIE: Termin regularnej kontroli!'
     ],
     'Romanian': [
         'ALERTĂ: Verificați parametrii!',
         'AVERTISMENT: Temperatura motorului ridicată!',
         'CRITIC: Nivel scăzut de combustibil detectat!',
-        'ATENȚIE: Tensiune critică a bateriei!',
-        'NOTĂ: Întreținere necesară!',
-        'PERICOL: RPM ridicat - Reduceți viteza!',
+        'ATENȚIE: Tensiune baterie critică!',
+        'NOTIFICARE: Întreținere service necesară!',
+        'PERICOL: Turație mare - Reduceți viteza!',
         'INFO: Sistem funcționează normal',
         'URGENT: Atenție imediată necesară!',
         'EROARE: Defecțiune sistem detectată!',
-        'MEMENTO: Inspecție regulată datorată!'
+        'MEMENTO: Inspecție regulată scadentă!'
     ],
     'Czech': [
-        'VÝSTRAHA: Zkontrolujte parametry!',
+        'VÝSTRAHA: Zkontrolujte své parametry!',
         'VAROVÁNÍ: Vysoká teplota motoru!',
         'KRITICKÉ: Zjištěna nízká hladina paliva!',
         'POZOR: Kritické napětí baterie!',
-        'UPOZORNĚNÍ: Vyžadována údržba!',
+        'OZNÁMENÍ: Vyžadována servisní údržba!',
         'NEBEZPEČÍ: Vysoké otáčky - Snižte rychlost!',
         'INFO: Systém funguje normálně',
-        'NALÉHAVÉ: Nutná okamžitá pozornost!',
+        'NALÉHAVÉ: Vyžadována okamžitá pozornost!',
         'CHYBA: Zjištěna porucha systému!',
         'PŘIPOMÍNKA: Splatná pravidelná kontrola!'
+    ],
+    'Greek': [
+        'ΣΥΝΑΓΕΡΜΟΣ: Ελέγξτε τις παραμέτρους σας!',
+        'ΠΡΟΕΙΔΟΠΟΙΗΣΗ: Υψηλή θερμοκρασία κινητήρα!',
+        'ΚΡΙΣΙΜΟ: Ανιχνεύθηκε χαμηλή στάθμη καυσίμου!',
+        'ΠΡΟΣΟΧΗ: Κρίσιμη τάση μπαταρίας!',
+        'ΕΙΔΟΠΟΙΗΣΗ: Απαιτείται συντήρηση σέρβις!',
+        'ΚΙΝΔΥΝΟΣ: Υψηλές στροφές - Μειώστε ταχύτητα!',
+        'ΠΛΗΡΟΦΟΡΙΕΣ: Το σύστημα λειτουργεί κανονικά',
+        'ΕΠΕΙΓΟΝ: Απαιτείται άμεση προσοχή!',
+        'ΣΦΑΛΜΑ: Ανιχνεύθηκε βλάβη συστήματος!',
+        'ΥΠΕΝΘΥΜΙΣΗ: Οφείλεται τακτικός έλεγχος!'
+    ],
+    'Hungarian': [
+        'FIGYELEM: Ellenőrizze a paramétereket!',
+        'FIGYELMEZTETÉS: Magas motorhőmérséklet!',
+        'KRITIKUS: Alacsony üzemanyagszint észlelve!',
+        'ÓVATOSAN: Kritikus akkumulátorfeszültség!',
+        'ÉRTESÍTÉS: Szerviz karbantartás szükséges!',
+        'VESZÉLY: Magas fordulatszám - Csökkentse sebességet!',
+        'INFO: Rendszer normálisan működik',
+        'SÜRGŐS: Azonnali figyelem szükséges!',
+        'HIBA: Rendszerhiba észlelve!',
+        'EMLÉKEZTETŐ: Esedékes rendszeres ellenőrzés!'
+    ],
+    'Swedish': [
+        'VARNING: Kontrollera dina parametrar!',
+        'VARNING: Hög motortemperatur!',
+        'KRITISK: Låg bränslenivå upptäckt!',
+        'FÖRSIKTIGHET: Kritisk batterispänning!',
+        'MEDDELANDE: Service underhåll krävs!',
+        'FARA: Högt varvtal - Minska hastighet!',
+        'INFO: System fungerar normalt',
+        'BRÅDSKANDE: Omedelbar uppmärksamhet krävs!',
+        'FEL: Systemfel upptäckt!',
+        'PÅMINNELSE: Regelbunden inspektion förfallen!'
+    ],
+    'Finnish': [
+        'HÄLYTYS: Tarkista parametrisi!',
+        'VAROITUS: Korkea moottorin lämpötila!',
+        'KRIITTINEN: Alhainen polttoainetaso havaittu!',
+        'VAROITUS: Kriittinen akun jännite!',
+        'ILMOITUS: Huolto vaaditaan!',
+        'VAARA: Korkeat kierrokset - Vähennä nopeutta!',
+        'INFO: Järjestelmä toimii normaalisti',
+        'KIIREELLINEN: Välitön huomio tarvitaan!',
+        'VIRHE: Järjestelmähäiriö havaittu!',
+        'MUISTUTUS: Säännöllinen tarkastus erääntynyt!'
+    ],
+    'Danish': [
+        'ADVARSEL: Tjek dine parametre!',
+        'ADVARSEL: Høj motortemperatur!',
+        'KRITISK: Lavt brændstofniveau opdaget!',
+        'FORSIGTIG: Kritisk batterispænding!',
+        'MEDDELELSE: Service vedligeholdelse påkrævet!',
+        'FARE: Høje omdrejninger - Reducer hastighed!',
+        'INFO: System fungerer normalt',
+        'HASTER: Øjeblikkelig opmærksomhed påkrævet!',
+        'FEJL: Systemfejl opdaget!',
+        'PÅMINDELSE: Regelmæssig inspektion forfalden!'
+    ],
+    'Norwegian': [
+        'VARSEL: Sjekk parametrene dine!',
+        'ADVARSEL: Høy motortemperatur!',
+        'KRITISK: Lavt drivstoffnivå oppdaget!',
+        'FORSIKTIG: Kritisk batterispenning!',
+        'MERKNAD: Service vedlikehold nødvendig!',
+        'FARE: Høyt turtall - Reduser hastighet!',
+        'INFO: System fungerer normalt',
+        'HASTER: Umiddelbar oppmerksomhet nødvendig!',
+        'FEIL: Systemfeil oppdaget!',
+        'PÅMINNELSE: Regelmessig inspeksjon forfalt!'
+    ],
+    'Slovak': [
+        'VÝSTRAHA: Skontrolujte parametre!',
+        'VAROVANIE: Vysoká teplota motora!',
+        'KRITICKÉ: Zistená nízka hladina paliva!',
+        'POZOR: Kritické napätie batérie!',
+        'OZNÁMENIE: Vyžaduje sa servisná údržba!',
+        'NEBEZPEČENSTVO: Vysoké otáčky - Znížte rýchlosť!',
+        'INFO: Systém funguje normálne',
+        'NALIEHAVÉ: Vyžaduje sa okamžitá pozornosť!',
+        'CHYBA: Zistená porucha systému!',
+        'PRIPOMIENKA: Splatná pravidelná kontrola!'
+    ],
+    'Croatian': [
+        'UPOZORENJE: Provjerite parametre!',
+        'UPOZORENJE: Visoka temperatura motora!',
+        'KRITIČNO: Otkrivena niska razina goriva!',
+        'OPREZ: Kritičan napon baterije!',
+        'OBAVIJEST: Potrebno servisno održavanje!',
+        'OPASNOST: Visoki okretaji - Smanjite brzinu!',
+        'INFO: Sustav radi normalno',
+        'HITNO: Potrebna hitna pažnja!',
+        'GREŠKA: Otkrivena neispravnost sustava!',
+        'PODSJETNIK: Dospjela redovna inspekcija!'
+    ],
+    'Bulgarian': [
+        'АЛАРМА: Проверете параметрите си!',
+        'ПРЕДУПРЕЖДЕНИЕ: Висока температура на двигателя!',
+        'КРИТИЧНО: Открито ниско ниво на гориво!',
+        'ВНИМАНИЕ: Критично напрежение на батерията!',
+        'ИЗВЕСТИЕ: Необходима сервизна поддръжка!',
+        'ОПАСНОСТ: Високи обороти - Намалете скоростта!',
+        'ИНФО: Системата работи нормално',
+        'СПЕШНО: Необходимо е незабавно внимание!',
+        'ГРЕШКА: Открита неизправност на системата!',
+        'НАПОМНЯНЕ: Дължи се редовна проверка!'
+    ],
+    'Lithuanian': [
+        'ĮSPĖJIMAS: Patikrinkite parametrus!',
+        'ĮSPĖJIMAS: Aukšta variklio temperatūra!',
+        'KRITINIS: Aptiktas žemas kuro lygis!',
+        'ATSARGIAI: Kritinė akumuliatoriaus įtampa!',
+        'PRANEŠIMAS: Reikalingas techninis aptarnavimas!',
+        'PAVOJUS: Aukšti apsisukimai - Sumažinkite greitį!',
+        'INFO: Sistema veikia normaliai',
+        'SKUBU: Reikalingas skubus dėmesys!',
+        'KLAIDA: Aptiktas sistemos gedimas!',
+        'PRIMINIMAS: Atėjo reguliarios patikros laikas!'
+    ],
+    'Slovenian': [
+        'OPOZORILO: Preverite parametre!',
+        'OPOZORILO: Visoka temperatura motorja!',
+        'KRITIČNO: Zaznana nizka raven goriva!',
+        'PREVIDNO: Kritična napetost baterije!',
+        'OBVESTILO: Potrebno servisno vzdrževanje!',
+        'NEVARNOST: Visoki vrtljaji - Zmanjšajte hitrost!',
+        'INFO: Sistem deluje normalno',
+        'NUJNO: Potrebna takojšnja pozornost!',
+        'NAPAKA: Zaznana okvara sistema!',
+        'OPOMNIK: Redni pregled je zapadel!'
+    ],
+    'Latvian': [
+        'BRĪDINĀJUMS: Pārbaudiet parametrus!',
+        'BRĪDINĀJUMS: Augsta motora temperatūra!',
+        'KRITISKS: Konstatēts zems degvielas līmenis!',
+        'UZMANĪBU: Kritisks akumulatora spriegums!',
+        'PAZIŅOJUMS: Nepieciešama apkope!',
+        'BĪSTAMI: Augsti apgriezieni - Samaziniet ātrumu!',
+        'INFO: Sistēma darbojas normāli',
+        'STEIDZAMI: Nepieciešama tūlītēja uzmanība!',
+        'KĻŪDA: Konstatēta sistēmas darbības kļūme!',
+        'ATGĀDINĀJUMS: Regulārā pārbaude nokavēta!'
+    ],
+    'Estonian': [
+        'HOIATUS: Kontrollige oma parameetreid!',
+        'HOIATUS: Kõrge mootori temperatuur!',
+        'KRIITILINE: Tuvastatud madal kütuse tase!',
+        'ETTEVAATUST: Kriitilne aku pinge!',
+        'TEADE: Vajalik teenindushooldus!',
+        'OHTLIK: Kõrged pöörded - Vähendage kiirust!',
+        'INFO: Süsteem töötab normaalselt',
+        'KIIRELOOMULINE: Vajalik kohene tähelepanu!',
+        'VIGA: Tuvastatud süsteemihäire!',
+        'MEELDETULETUS: Regulaarne kontroll on tähtajaks!'
+    ],
+    'Irish': [
+        'AIRDEALL: Seiceáil do pharaiméadair!',
+        'RABHADH: Teocht innil ard!',
+        'CRITICIÚIL: Leibhéal íseal breosla braite!',
+        'AIRE: Voltais ceallraí criticiúil!',
+        'FÓGRA: Cothabháil seirbhíse ag teastáil!',
+        'CONTÚIRT: RPM ard - Laghdaigh luas!',
+        'EOLAS: Córas ag feidhmiú go normálta',
+        'PRÁINNEACH: Aird láithreach ag teastáil!',
+        'EARRÁID: Mífheidhmiú córais braite!',
+        'MEABHRÚCHÁN: Iniúchadh rialta dlite!'
+    ],
+    'Maltese': [
+        'TWISSIJA: Iċċekkja l-parametri tiegħek!',
+        'TWISSIJA: Temperatura għolja tal-magna!',
+        'KRITIKU: Livell baxx ta\' fjuwil iskopert!',
+        'ATTENZJONI: Vultaġġ kritiku tal-batterija!',
+        'AVVIŻ: Manutenzjoni tas-servizz meħtieġa!',
+        'PERIKLU: RPM għoli - Naqqas il-veloċità!',
+        'INFO: Is-sistema qed topera normalment',
+        'URĠENTI: Attenzjoni immedjata meħtieġa!',
+        'ŻBALL: Ħsara fis-sistema skoperta!',
+        'TFAKKIRA: Spezzjoni regolari dovuta!'
+    ],
+    'Luxembourgish': [
+        'ALARM: Iwwerpréift Är Parameter!',
+        'WARNUNG: Héich Motortemperatur!',
+        'KRITESCH: Niddrege Brennstoffniveau detektéiert!',
+        'VORSICHT: Kritesch Batteriespannung!',
+        'NOTIZ: Service Ënnerhalt erfuerderlech!',
+        'GEFOR: Héich Ëmdreiungen - Reduséiert Geschwindegkeet!',
+        'INFO: System funktionéiert normal',
+        'DRÉNGEND: Direkt Opmierksamkeet erfuerderlech!',
+        'FEELER: Systemstéierung detektéiert!',
+        'ERËNNERUNG: Regelméisseg Inspektioun fälleg!'
+    ],
+    'Icelandic': [
+        'VIÐVÖRUN: Athugaðu færibreytur þínar!',
+        'VIÐVÖRUN: Há hitastig vélar!',
+        'ALVARLEGT: Lágur eldsneytisstaða greindur!',
+        'VARÚÐ: Mikilvæg rafhlöðuspenna!',
+        'TILKYNNING: Þjónustuviðhald nauðsynlegt!',
+        'HÆTTA: Hátt snúningshraða - Minnkaðu hraða!',
+        'UPPLÝSINGAR: Kerfi starfar eðlilega',
+        'BRÝNT: Tafarlaus athygli nauðsynleg!',
+        'VILLA: Bilun kerfis greind!',
+        'ÁMINNING: Regluleg skoðun á gjalddaga!'
     ]
 }
-
-# For remaining languages, use English as placeholder
-for lang in languages:
-    if lang not in alert_translations:
-        alert_translations[lang] = alert_translations['English']
 
 # Test data for MasterSheet
 test_data = [
@@ -339,7 +538,7 @@ for idx, language in enumerate(languages, 1):
 # Save the workbook
 today_date = datetime.now().strftime("%d%m%Y")
 filename = f"Tractor_Display_TestData_{today_date}.xlsx"
-filepath = f"D:\\A FULL ENGINEERING DATA\\1.GenAI\\FolderMatchWithTextImage\\{filename}"
+filepath = f"D:\\A FULL ENGINEERING DATA\\1.GenAI\\DBM_TestAutomation\\{filename}"
 
 wb.save(filepath)
 
