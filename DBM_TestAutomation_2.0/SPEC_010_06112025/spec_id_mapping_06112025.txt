@@ -1,0 +1,4 @@
+Specification ID: SPEC_010
+Alert Message: REMINDER: Regular inspection due!
+Date: 06112025
+Total Screenshots: 27

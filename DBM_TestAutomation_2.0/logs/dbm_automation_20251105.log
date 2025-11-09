@@ -1,0 +1,540 @@
+2025-11-05 19:01:34 | INFO     | ================================================================================
+2025-11-05 19:01:34 | INFO     | APPLICATION STARTED
+2025-11-05 19:01:34 | INFO     | ================================================================================
+2025-11-05 19:01:34 | INFO     | Window initialized: 1200x800 (minimum: 1000x700)
+2025-11-05 19:01:34 | INFO     | Created 3 tabs: DBM Screen, Quality Assurance, Test Results Viewer
+2025-11-05 19:01:35 | INFO     | Application initialization completed successfully
+2025-11-05 19:01:35 | INFO     | Tab switched to: DBM Screen
+2025-11-05 19:01:35 | DEBUG    | Window resized: 1200x800
+2025-11-05 19:12:40 | INFO     | ================================================================================
+2025-11-05 19:12:40 | INFO     | APPLICATION STARTED
+2025-11-05 19:12:40 | INFO     | ================================================================================
+2025-11-05 19:12:40 | INFO     | Window initialized: 1200x800 (minimum: 800x600)
+2025-11-05 19:12:40 | INFO     | Created 3 tabs: DBM Screen, Quality Assurance, Test Results Viewer
+2025-11-05 19:12:40 | INFO     | Application initialization completed successfully
+2025-11-05 19:12:40 | INFO     | Tab switched to: DBM Screen
+2025-11-05 19:12:40 | DEBUG    | Window resized: 1200x800
+2025-11-05 19:15:34 | INFO     | ================================================================================
+2025-11-05 19:15:34 | INFO     | APPLICATION STARTED
+2025-11-05 19:15:34 | INFO     | ================================================================================
+2025-11-05 19:15:34 | INFO     | Window initialized: 1200x800 (minimum: 800x600)
+2025-11-05 19:15:34 | INFO     | Created 3 tabs: DBM Screen, Quality Assurance, Test Results Viewer
+2025-11-05 19:15:34 | INFO     | Application initialization completed successfully
+2025-11-05 19:15:34 | INFO     | Tab switched to: DBM Screen
+2025-11-05 19:15:34 | DEBUG    | Window resized: 1200x800
+2025-11-05 19:16:42 | INFO     | ================================================================================
+2025-11-05 19:16:42 | INFO     | APPLICATION STARTED
+2025-11-05 19:16:42 | INFO     | ================================================================================
+2025-11-05 19:16:42 | INFO     | Window initialized: 1200x800 (minimum: 800x600)
+2025-11-05 19:16:42 | INFO     | Created 3 tabs: DBM Screen, Quality Assurance, Test Results Viewer
+2025-11-05 19:16:43 | INFO     | Application initialization completed successfully
+2025-11-05 19:16:43 | INFO     | Tab switched to: DBM Screen
+2025-11-05 19:16:43 | DEBUG    | Window resized: 1200x800
+2025-11-05 19:16:57 | DEBUG    | Window resized: 1920x1057
+2025-11-05 19:17:00 | DEBUG    | Window resized: 1200x800
+2025-11-05 19:17:05 | DEBUG    | Window resized: 1200x851
+2025-11-05 19:17:11 | DEBUG    | Window resized: 1920x1057
+2025-11-05 19:17:17 | INFO     | User clicked 'Browse' to select Excel file
+2025-11-05 19:17:20 | INFO     | Excel file selected: Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:17:20 | DEBUG    | Full path: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:17:20 | INFO     | Loading Specification IDs from Excel...
+2025-11-05 19:17:20 | DEBUG    | Excel workbook loaded, found 28 sheets
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_001: ALERT: Check your parameters!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_002: WARNING: Engine temperature high!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_003: CRITICAL: Low fuel level detected!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_004: CAUTION: Battery voltage critical!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_005: NOTICE: Service maintenance required!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_006: DANGER: High RPM - Reduce speed!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_007: INFO: System operating normally...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_008: URGENT: Immediate attention needed!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_009: ERROR: System malfunction detected!...
+2025-11-05 19:17:20 | DEBUG    |   Loaded SPEC_010: REMINDER: Regular inspection due!...
+2025-11-05 19:17:20 | INFO     | Successfully loaded 10 Specification IDs
+2025-11-05 19:17:25 | INFO     | Specification ID selected: SPEC_001
+2025-11-05 19:17:25 | DEBUG    | Alert text: ALERT: Check your parameters!
+2025-11-05 19:17:25 | INFO     | Display updated with new Spec ID
+2025-11-05 19:17:29 | INFO     | ============================================================
+2025-11-05 19:17:29 | INFO     | SCREENSHOT GENERATION STARTED
+2025-11-05 19:17:29 | INFO     | ============================================================
+2025-11-05 19:17:29 | INFO     | Generating screenshots for Spec ID: SPEC_001
+2025-11-05 19:17:29 | INFO     | Total languages to process: 27
+2025-11-05 19:17:29 | INFO     | Created output folder: SPEC_001_05112025
+2025-11-05 19:17:29 | DEBUG    | Processing language: English
+2025-11-05 19:17:30 | INFO     | Saved screenshot 1/27: English_05112025.png
+2025-11-05 19:17:30 | DEBUG    | Processing language: German
+2025-11-05 19:17:30 | INFO     | Saved screenshot 2/27: German_05112025.png
+2025-11-05 19:17:30 | DEBUG    | Processing language: French
+2025-11-05 19:17:30 | INFO     | Saved screenshot 3/27: French_05112025.png
+2025-11-05 19:17:30 | DEBUG    | Processing language: Spanish
+2025-11-05 19:17:30 | INFO     | Saved screenshot 4/27: Spanish_05112025.png
+2025-11-05 19:17:30 | DEBUG    | Processing language: Italian
+2025-11-05 19:17:30 | INFO     | Saved screenshot 5/27: Italian_05112025.png
+2025-11-05 19:17:30 | DEBUG    | Processing language: Portuguese
+2025-11-05 19:17:30 | INFO     | Saved screenshot 6/27: Portuguese_05112025.png
+2025-11-05 19:17:30 | DEBUG    | Processing language: Dutch
+2025-11-05 19:17:31 | INFO     | Saved screenshot 7/27: Dutch_05112025.png
+2025-11-05 19:17:31 | DEBUG    | Processing language: Polish
+2025-11-05 19:17:31 | INFO     | Saved screenshot 8/27: Polish_05112025.png
+2025-11-05 19:17:31 | DEBUG    | Processing language: Romanian
+2025-11-05 19:17:31 | INFO     | Saved screenshot 9/27: Romanian_05112025.png
+2025-11-05 19:17:31 | DEBUG    | Processing language: Czech
+2025-11-05 19:17:31 | INFO     | Saved screenshot 10/27: Czech_05112025.png
+2025-11-05 19:17:31 | DEBUG    | Processing language: Greek
+2025-11-05 19:17:31 | INFO     | Saved screenshot 11/27: Greek_05112025.png
+2025-11-05 19:17:31 | DEBUG    | Processing language: Hungarian
+2025-11-05 19:17:32 | INFO     | Saved screenshot 12/27: Hungarian_05112025.png
+2025-11-05 19:17:32 | DEBUG    | Processing language: Swedish
+2025-11-05 19:17:32 | INFO     | Saved screenshot 13/27: Swedish_05112025.png
+2025-11-05 19:17:32 | DEBUG    | Processing language: Finnish
+2025-11-05 19:17:32 | INFO     | Saved screenshot 14/27: Finnish_05112025.png
+2025-11-05 19:17:32 | DEBUG    | Processing language: Danish
+2025-11-05 19:17:32 | INFO     | Saved screenshot 15/27: Danish_05112025.png
+2025-11-05 19:17:32 | DEBUG    | Processing language: Norwegian
+2025-11-05 19:17:32 | INFO     | Saved screenshot 16/27: Norwegian_05112025.png
+2025-11-05 19:17:32 | DEBUG    | Processing language: Slovak
+2025-11-05 19:17:32 | INFO     | Saved screenshot 17/27: Slovak_05112025.png
+2025-11-05 19:17:32 | DEBUG    | Processing language: Croatian
+2025-11-05 19:17:33 | INFO     | Saved screenshot 18/27: Croatian_05112025.png
+2025-11-05 19:17:33 | DEBUG    | Processing language: Bulgarian
+2025-11-05 19:17:33 | INFO     | Saved screenshot 19/27: Bulgarian_05112025.png
+2025-11-05 19:17:33 | DEBUG    | Processing language: Lithuanian
+2025-11-05 19:17:33 | INFO     | Saved screenshot 20/27: Lithuanian_05112025.png
+2025-11-05 19:17:33 | DEBUG    | Processing language: Slovenian
+2025-11-05 19:17:33 | INFO     | Saved screenshot 21/27: Slovenian_05112025.png
+2025-11-05 19:17:33 | DEBUG    | Processing language: Latvian
+2025-11-05 19:17:33 | INFO     | Saved screenshot 22/27: Latvian_05112025.png
+2025-11-05 19:17:33 | DEBUG    | Processing language: Estonian
+2025-11-05 19:17:33 | INFO     | Saved screenshot 23/27: Estonian_05112025.png
+2025-11-05 19:17:33 | DEBUG    | Processing language: Irish
+2025-11-05 19:17:34 | INFO     | Saved screenshot 24/27: Irish_05112025.png
+2025-11-05 19:17:34 | DEBUG    | Processing language: Maltese
+2025-11-05 19:17:34 | INFO     | Saved screenshot 25/27: Maltese_05112025.png
+2025-11-05 19:17:34 | DEBUG    | Processing language: Luxembourgish
+2025-11-05 19:17:34 | INFO     | Saved screenshot 26/27: Luxembourgish_05112025.png
+2025-11-05 19:17:34 | DEBUG    | Processing language: Icelandic
+2025-11-05 19:17:34 | INFO     | Saved screenshot 27/27: Icelandic_05112025.png
+2025-11-05 19:17:34 | INFO     | ============================================================
+2025-11-05 19:17:34 | INFO     | SCREENSHOT GENERATION COMPLETED SUCCESSFULLY
+2025-11-05 19:17:34 | INFO     | Total screenshots saved: 27
+2025-11-05 19:17:34 | INFO     | Output folder: D:\A FULL ENGINEERING DATA\1.GenAI\DBM_TestAutomation\SPEC_001_05112025
+2025-11-05 19:17:34 | INFO     | ============================================================
+2025-11-05 19:17:38 | INFO     | Tab switched to: Quality Assurance
+2025-11-05 19:17:42 | INFO     | User clicked 'Browse' to select test artifacts folder
+2025-11-05 19:17:50 | INFO     | Test artifacts folder selected: SPEC_001_05112025
+2025-11-05 19:17:50 | DEBUG    | Full path: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/SPEC_001_05112025
+2025-11-05 19:17:52 | INFO     | ================================================================================
+2025-11-05 19:17:52 | INFO     | QUALITY VALIDATION STARTED
+2025-11-05 19:17:52 | INFO     | ================================================================================
+2025-11-05 19:17:52 | DEBUG    | Excel file: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:17:52 | DEBUG    | Folder path: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/SPEC_001_05112025
+2025-11-05 19:17:52 | INFO     | Loading Excel workbook...
+2025-11-05 19:17:52 | INFO     | Found 28 sheets in workbook
+2025-11-05 19:17:52 | INFO     | Found 27 screenshot files in folder
+2025-11-05 19:17:52 | INFO     | Specification ID used for validation: SPEC_001
+2025-11-05 19:17:52 | INFO     | Starting validation for each language sheet...
+2025-11-05 19:17:52 | DEBUG    | Processing sheet: English
+2025-11-05 19:17:52 | DEBUG    | Found screenshot: English_05112025.png
+2025-11-05 19:17:52 | DEBUG    | Expected text for English: ALERT: Check your parameters!...
+2025-11-05 19:17:52 | DEBUG    | Running OCR validation for English...
+2025-11-05 19:17:54 | INFO     | Validated 1: English - FAIL
+2025-11-05 19:17:54 | DEBUG    | Processing sheet: German
+2025-11-05 19:17:54 | DEBUG    | Found screenshot: German_05112025.png
+2025-11-05 19:17:54 | DEBUG    | Expected text for German: ALARM: Überprüfen Sie Ihre Parameter!...
+2025-11-05 19:17:54 | DEBUG    | Running OCR validation for German...
+2025-11-05 19:17:54 | INFO     | Validated 2: German - FAIL
+2025-11-05 19:17:54 | DEBUG    | Processing sheet: French
+2025-11-05 19:17:54 | DEBUG    | Found screenshot: French_05112025.png
+2025-11-05 19:17:54 | DEBUG    | Expected text for French: ALERTE: Vérifiez vos paramètres!...
+2025-11-05 19:17:54 | DEBUG    | Running OCR validation for French...
+2025-11-05 19:17:54 | INFO     | Validated 3: French - FAIL
+2025-11-05 19:17:54 | DEBUG    | Processing sheet: Spanish
+2025-11-05 19:17:54 | DEBUG    | Found screenshot: Spanish_05112025.png
+2025-11-05 19:17:54 | DEBUG    | Expected text for Spanish: ¡ALERTA: Verifique sus parámetros!...
+2025-11-05 19:17:54 | DEBUG    | Running OCR validation for Spanish...
+2025-11-05 19:17:55 | INFO     | Validated 4: Spanish - FAIL
+2025-11-05 19:17:55 | DEBUG    | Processing sheet: Italian
+2025-11-05 19:17:55 | DEBUG    | Found screenshot: Italian_05112025.png
+2025-11-05 19:17:55 | DEBUG    | Expected text for Italian: AVVISO: Controlla i tuoi parametri!...
+2025-11-05 19:17:55 | DEBUG    | Running OCR validation for Italian...
+2025-11-05 19:17:55 | INFO     | Validated 5: Italian - FAIL
+2025-11-05 19:17:55 | DEBUG    | Processing sheet: Portuguese
+2025-11-05 19:17:55 | DEBUG    | Found screenshot: Portuguese_05112025.png
+2025-11-05 19:17:55 | DEBUG    | Expected text for Portuguese: ALERTA: Verifique seus parâmetros!...
+2025-11-05 19:17:55 | DEBUG    | Running OCR validation for Portuguese...
+2025-11-05 19:17:55 | INFO     | Validated 6: Portuguese - FAIL
+2025-11-05 19:17:55 | DEBUG    | Processing sheet: Dutch
+2025-11-05 19:17:55 | DEBUG    | Found screenshot: Dutch_05112025.png
+2025-11-05 19:17:55 | DEBUG    | Expected text for Dutch: WAARSCHUWING: Controleer uw parameters!...
+2025-11-05 19:17:55 | DEBUG    | Running OCR validation for Dutch...
+2025-11-05 19:17:55 | INFO     | Validated 7: Dutch - FAIL
+2025-11-05 19:17:55 | DEBUG    | Processing sheet: Polish
+2025-11-05 19:17:55 | DEBUG    | Found screenshot: Polish_05112025.png
+2025-11-05 19:17:55 | DEBUG    | Expected text for Polish: ALARM: Sprawdź swoje parametry!...
+2025-11-05 19:17:55 | DEBUG    | Running OCR validation for Polish...
+2025-11-05 19:17:56 | INFO     | Validated 8: Polish - FAIL
+2025-11-05 19:17:56 | DEBUG    | Processing sheet: Romanian
+2025-11-05 19:17:56 | DEBUG    | Found screenshot: Romanian_05112025.png
+2025-11-05 19:17:56 | DEBUG    | Expected text for Romanian: ALERTĂ: Verificați parametrii!...
+2025-11-05 19:17:56 | DEBUG    | Running OCR validation for Romanian...
+2025-11-05 19:17:56 | INFO     | Validated 9: Romanian - FAIL
+2025-11-05 19:17:56 | DEBUG    | Processing sheet: Czech
+2025-11-05 19:17:56 | DEBUG    | Found screenshot: Czech_05112025.png
+2025-11-05 19:17:56 | DEBUG    | Expected text for Czech: VÝSTRAHA: Zkontrolujte své parametry!...
+2025-11-05 19:17:56 | DEBUG    | Running OCR validation for Czech...
+2025-11-05 19:17:56 | INFO     | Validated 10: Czech - FAIL
+2025-11-05 19:17:56 | DEBUG    | Processing sheet: Greek
+2025-11-05 19:17:56 | DEBUG    | Found screenshot: Greek_05112025.png
+2025-11-05 19:17:56 | DEBUG    | Expected text for Greek: ΣΥΝΑΓΕΡΜΟΣ: Ελέγξτε τις παραμέτρους σας!...
+2025-11-05 19:17:56 | DEBUG    | Running OCR validation for Greek...
+2025-11-05 19:17:56 | INFO     | Validated 11: Greek - FAIL
+2025-11-05 19:17:56 | DEBUG    | Processing sheet: Hungarian
+2025-11-05 19:17:56 | DEBUG    | Found screenshot: Hungarian_05112025.png
+2025-11-05 19:17:56 | DEBUG    | Expected text for Hungarian: FIGYELEM: Ellenőrizze a paramétereket!...
+2025-11-05 19:17:56 | DEBUG    | Running OCR validation for Hungarian...
+2025-11-05 19:17:57 | INFO     | Validated 12: Hungarian - FAIL
+2025-11-05 19:17:57 | DEBUG    | Processing sheet: Swedish
+2025-11-05 19:17:57 | DEBUG    | Found screenshot: Swedish_05112025.png
+2025-11-05 19:17:57 | DEBUG    | Expected text for Swedish: VARNING: Kontrollera dina parametrar!...
+2025-11-05 19:17:57 | DEBUG    | Running OCR validation for Swedish...
+2025-11-05 19:17:57 | INFO     | Validated 13: Swedish - FAIL
+2025-11-05 19:17:57 | DEBUG    | Processing sheet: Finnish
+2025-11-05 19:17:57 | DEBUG    | Found screenshot: Finnish_05112025.png
+2025-11-05 19:17:57 | DEBUG    | Expected text for Finnish: HÄLYTYS: Tarkista parametrisi!...
+2025-11-05 19:17:57 | DEBUG    | Running OCR validation for Finnish...
+2025-11-05 19:17:57 | INFO     | Validated 14: Finnish - FAIL
+2025-11-05 19:17:57 | DEBUG    | Processing sheet: Danish
+2025-11-05 19:17:57 | DEBUG    | Found screenshot: Danish_05112025.png
+2025-11-05 19:17:57 | DEBUG    | Expected text for Danish: ADVARSEL: Tjek dine parametre!...
+2025-11-05 19:17:57 | DEBUG    | Running OCR validation for Danish...
+2025-11-05 19:17:57 | INFO     | Validated 15: Danish - FAIL
+2025-11-05 19:17:57 | DEBUG    | Processing sheet: Norwegian
+2025-11-05 19:17:57 | DEBUG    | Found screenshot: Norwegian_05112025.png
+2025-11-05 19:17:57 | DEBUG    | Expected text for Norwegian: VARSEL: Sjekk parametrene dine!...
+2025-11-05 19:17:57 | DEBUG    | Running OCR validation for Norwegian...
+2025-11-05 19:17:58 | INFO     | Validated 16: Norwegian - FAIL
+2025-11-05 19:17:58 | DEBUG    | Processing sheet: Slovak
+2025-11-05 19:17:58 | DEBUG    | Found screenshot: Slovak_05112025.png
+2025-11-05 19:17:58 | DEBUG    | Expected text for Slovak: VÝSTRAHA: Skontrolujte parametre!...
+2025-11-05 19:17:58 | DEBUG    | Running OCR validation for Slovak...
+2025-11-05 19:17:58 | INFO     | Validated 17: Slovak - FAIL
+2025-11-05 19:17:58 | DEBUG    | Processing sheet: Croatian
+2025-11-05 19:17:58 | DEBUG    | Found screenshot: Croatian_05112025.png
+2025-11-05 19:17:58 | DEBUG    | Expected text for Croatian: UPOZORENJE: Provjerite parametre!...
+2025-11-05 19:17:58 | DEBUG    | Running OCR validation for Croatian...
+2025-11-05 19:17:58 | INFO     | Validated 18: Croatian - FAIL
+2025-11-05 19:17:58 | DEBUG    | Processing sheet: Bulgarian
+2025-11-05 19:17:58 | DEBUG    | Found screenshot: Bulgarian_05112025.png
+2025-11-05 19:17:58 | DEBUG    | Expected text for Bulgarian: АЛАРМА: Проверете параметрите си!...
+2025-11-05 19:17:58 | DEBUG    | Running OCR validation for Bulgarian...
+2025-11-05 19:17:59 | INFO     | Validated 19: Bulgarian - FAIL
+2025-11-05 19:17:59 | DEBUG    | Processing sheet: Lithuanian
+2025-11-05 19:17:59 | DEBUG    | Found screenshot: Lithuanian_05112025.png
+2025-11-05 19:17:59 | DEBUG    | Expected text for Lithuanian: ĮSPĖJIMAS: Patikrinkite parametrus!...
+2025-11-05 19:17:59 | DEBUG    | Running OCR validation for Lithuanian...
+2025-11-05 19:17:59 | INFO     | Validated 20: Lithuanian - FAIL
+2025-11-05 19:17:59 | DEBUG    | Processing sheet: Slovenian
+2025-11-05 19:17:59 | DEBUG    | Found screenshot: Slovenian_05112025.png
+2025-11-05 19:17:59 | DEBUG    | Expected text for Slovenian: OPOZORILO: Preverite parametre!...
+2025-11-05 19:17:59 | DEBUG    | Running OCR validation for Slovenian...
+2025-11-05 19:17:59 | INFO     | Validated 21: Slovenian - FAIL
+2025-11-05 19:17:59 | DEBUG    | Processing sheet: Latvian
+2025-11-05 19:17:59 | DEBUG    | Found screenshot: Latvian_05112025.png
+2025-11-05 19:17:59 | DEBUG    | Expected text for Latvian: BRĪDINĀJUMS: Pārbaudiet parametrus!...
+2025-11-05 19:17:59 | DEBUG    | Running OCR validation for Latvian...
+2025-11-05 19:17:59 | INFO     | Validated 22: Latvian - FAIL
+2025-11-05 19:17:59 | DEBUG    | Processing sheet: Estonian
+2025-11-05 19:17:59 | DEBUG    | Found screenshot: Estonian_05112025.png
+2025-11-05 19:17:59 | DEBUG    | Expected text for Estonian: HOIATUS: Kontrollige oma parameetreid!...
+2025-11-05 19:17:59 | DEBUG    | Running OCR validation for Estonian...
+2025-11-05 19:18:00 | INFO     | Validated 23: Estonian - FAIL
+2025-11-05 19:18:00 | DEBUG    | Processing sheet: Irish
+2025-11-05 19:18:00 | DEBUG    | Found screenshot: Irish_05112025.png
+2025-11-05 19:18:00 | DEBUG    | Expected text for Irish: AIRDEALL: Seiceáil do pharaiméadair!...
+2025-11-05 19:18:00 | DEBUG    | Running OCR validation for Irish...
+2025-11-05 19:18:00 | INFO     | Validated 24: Irish - FAIL
+2025-11-05 19:18:00 | DEBUG    | Processing sheet: Maltese
+2025-11-05 19:18:00 | DEBUG    | Found screenshot: Maltese_05112025.png
+2025-11-05 19:18:00 | DEBUG    | Expected text for Maltese: TWISSIJA: Iċċekkja l-parametri tiegħek!...
+2025-11-05 19:18:00 | DEBUG    | Running OCR validation for Maltese...
+2025-11-05 19:18:00 | INFO     | Validated 25: Maltese - FAIL
+2025-11-05 19:18:00 | DEBUG    | Processing sheet: Luxembourgish
+2025-11-05 19:18:00 | DEBUG    | Found screenshot: Luxembourgish_05112025.png
+2025-11-05 19:18:00 | DEBUG    | Expected text for Luxembourgish: ALARM: Iwwerpréift Är Parameter!...
+2025-11-05 19:18:00 | DEBUG    | Running OCR validation for Luxembourgish...
+2025-11-05 19:18:00 | INFO     | Validated 26: Luxembourgish - FAIL
+2025-11-05 19:18:00 | DEBUG    | Processing sheet: Icelandic
+2025-11-05 19:18:00 | DEBUG    | Found screenshot: Icelandic_05112025.png
+2025-11-05 19:18:00 | DEBUG    | Expected text for Icelandic: VIÐVÖRUN: Athugaðu færibreytur þínar!...
+2025-11-05 19:18:00 | DEBUG    | Running OCR validation for Icelandic...
+2025-11-05 19:18:01 | INFO     | Validated 27: Icelandic - FAIL
+2025-11-05 19:18:01 | INFO     | Saving validation results to Excel...
+2025-11-05 19:18:01 | INFO     | Excel file saved successfully
+2025-11-05 19:18:01 | INFO     | ================================================================================
+2025-11-05 19:18:01 | INFO     | QUALITY VALIDATION SUMMARY
+2025-11-05 19:18:01 | INFO     | Total validated: 27
+2025-11-05 19:18:01 | INFO     | Passed: 0
+2025-11-05 19:18:01 | INFO     | Failed: 27
+2025-11-05 19:18:01 | INFO     | Success rate: 0.0%
+2025-11-05 19:18:01 | INFO     | ================================================================================
+2025-11-05 19:18:19 | INFO     | Tab switched to: Test Results Viewer
+2025-11-05 19:18:21 | INFO     | User clicked 'Load/Refresh All Sheets' in Test Results Viewer
+2025-11-05 19:18:21 | INFO     | Loading results from: Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:18:21 | DEBUG    | Found 27 language sheets to load
+2025-11-05 19:18:21 | INFO     | Successfully loaded 27 language sheets in Results Viewer
+2025-11-05 19:21:59 | INFO     | Tab switched to: Quality Assurance
+2025-11-05 19:37:39 | INFO     | ================================================================================
+2025-11-05 19:37:39 | INFO     | APPLICATION STARTED
+2025-11-05 19:37:39 | INFO     | ================================================================================
+2025-11-05 19:37:39 | INFO     | Window initialized: 1200x800 (minimum: 800x600)
+2025-11-05 19:37:39 | INFO     | Created 3 tabs: DBM Screen, Quality Assurance, Test Results Viewer
+2025-11-05 19:37:40 | INFO     | Application initialization completed successfully
+2025-11-05 19:37:40 | INFO     | Tab switched to: DBM Screen
+2025-11-05 19:37:40 | DEBUG    | Window resized: 1200x800
+2025-11-05 19:37:42 | DEBUG    | Window resized: 1920x1057
+2025-11-05 19:37:46 | INFO     | User clicked 'Browse' to select Excel file
+2025-11-05 19:37:50 | INFO     | Excel file selected: Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:37:50 | DEBUG    | Full path: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:37:50 | INFO     | Loading Specification IDs from Excel...
+2025-11-05 19:37:50 | DEBUG    | Excel workbook loaded, found 28 sheets
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_001: ALERT: Check your parameters!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_002: WARNING: Engine temperature high!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_003: CRITICAL: Low fuel level detected!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_004: CAUTION: Battery voltage critical!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_005: NOTICE: Service maintenance required!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_006: DANGER: High RPM - Reduce speed!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_007: INFO: System operating normally...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_008: URGENT: Immediate attention needed!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_009: ERROR: System malfunction detected!...
+2025-11-05 19:37:50 | DEBUG    |   Loaded SPEC_010: REMINDER: Regular inspection due!...
+2025-11-05 19:37:50 | INFO     | Successfully loaded 10 Specification IDs
+2025-11-05 19:37:57 | INFO     | Specification ID selected: SPEC_001
+2025-11-05 19:37:57 | DEBUG    | Alert text: ALERT: Check your parameters!
+2025-11-05 19:37:57 | INFO     | Display updated with new Spec ID
+2025-11-05 19:38:01 | INFO     | ============================================================
+2025-11-05 19:38:01 | INFO     | SCREENSHOT GENERATION STARTED
+2025-11-05 19:38:01 | INFO     | ============================================================
+2025-11-05 19:38:01 | INFO     | Generating screenshots for Spec ID: SPEC_001
+2025-11-05 19:38:01 | INFO     | Total languages to process: 27
+2025-11-05 19:38:01 | INFO     | Using existing folder: SPEC_001_05112025
+2025-11-05 19:38:01 | DEBUG    | Processing language: English
+2025-11-05 19:38:01 | INFO     | Saved screenshot 1/27: English_05112025.png
+2025-11-05 19:38:01 | DEBUG    | Processing language: German
+2025-11-05 19:38:01 | INFO     | Saved screenshot 2/27: German_05112025.png
+2025-11-05 19:38:01 | DEBUG    | Processing language: French
+2025-11-05 19:38:02 | INFO     | Saved screenshot 3/27: French_05112025.png
+2025-11-05 19:38:02 | DEBUG    | Processing language: Spanish
+2025-11-05 19:38:02 | INFO     | Saved screenshot 4/27: Spanish_05112025.png
+2025-11-05 19:38:02 | DEBUG    | Processing language: Italian
+2025-11-05 19:38:02 | INFO     | Saved screenshot 5/27: Italian_05112025.png
+2025-11-05 19:38:02 | DEBUG    | Processing language: Portuguese
+2025-11-05 19:38:02 | INFO     | Saved screenshot 6/27: Portuguese_05112025.png
+2025-11-05 19:38:02 | DEBUG    | Processing language: Dutch
+2025-11-05 19:38:02 | INFO     | Saved screenshot 7/27: Dutch_05112025.png
+2025-11-05 19:38:02 | DEBUG    | Processing language: Polish
+2025-11-05 19:38:02 | INFO     | Saved screenshot 8/27: Polish_05112025.png
+2025-11-05 19:38:02 | DEBUG    | Processing language: Romanian
+2025-11-05 19:38:03 | INFO     | Saved screenshot 9/27: Romanian_05112025.png
+2025-11-05 19:38:03 | DEBUG    | Processing language: Czech
+2025-11-05 19:38:03 | INFO     | Saved screenshot 10/27: Czech_05112025.png
+2025-11-05 19:38:03 | DEBUG    | Processing language: Greek
+2025-11-05 19:38:03 | INFO     | Saved screenshot 11/27: Greek_05112025.png
+2025-11-05 19:38:03 | DEBUG    | Processing language: Hungarian
+2025-11-05 19:38:03 | INFO     | Saved screenshot 12/27: Hungarian_05112025.png
+2025-11-05 19:38:03 | DEBUG    | Processing language: Swedish
+2025-11-05 19:38:03 | INFO     | Saved screenshot 13/27: Swedish_05112025.png
+2025-11-05 19:38:03 | DEBUG    | Processing language: Finnish
+2025-11-05 19:38:04 | INFO     | Saved screenshot 14/27: Finnish_05112025.png
+2025-11-05 19:38:04 | DEBUG    | Processing language: Danish
+2025-11-05 19:38:04 | INFO     | Saved screenshot 15/27: Danish_05112025.png
+2025-11-05 19:38:04 | DEBUG    | Processing language: Norwegian
+2025-11-05 19:38:04 | INFO     | Saved screenshot 16/27: Norwegian_05112025.png
+2025-11-05 19:38:04 | DEBUG    | Processing language: Slovak
+2025-11-05 19:38:04 | INFO     | Saved screenshot 17/27: Slovak_05112025.png
+2025-11-05 19:38:04 | DEBUG    | Processing language: Croatian
+2025-11-05 19:38:04 | INFO     | Saved screenshot 18/27: Croatian_05112025.png
+2025-11-05 19:38:04 | DEBUG    | Processing language: Bulgarian
+2025-11-05 19:38:04 | INFO     | Saved screenshot 19/27: Bulgarian_05112025.png
+2025-11-05 19:38:04 | DEBUG    | Processing language: Lithuanian
+2025-11-05 19:38:05 | INFO     | Saved screenshot 20/27: Lithuanian_05112025.png
+2025-11-05 19:38:05 | DEBUG    | Processing language: Slovenian
+2025-11-05 19:38:05 | INFO     | Saved screenshot 21/27: Slovenian_05112025.png
+2025-11-05 19:38:05 | DEBUG    | Processing language: Latvian
+2025-11-05 19:38:05 | INFO     | Saved screenshot 22/27: Latvian_05112025.png
+2025-11-05 19:38:05 | DEBUG    | Processing language: Estonian
+2025-11-05 19:38:05 | INFO     | Saved screenshot 23/27: Estonian_05112025.png
+2025-11-05 19:38:05 | DEBUG    | Processing language: Irish
+2025-11-05 19:38:05 | INFO     | Saved screenshot 24/27: Irish_05112025.png
+2025-11-05 19:38:05 | DEBUG    | Processing language: Maltese
+2025-11-05 19:38:05 | INFO     | Saved screenshot 25/27: Maltese_05112025.png
+2025-11-05 19:38:05 | DEBUG    | Processing language: Luxembourgish
+2025-11-05 19:38:06 | INFO     | Saved screenshot 26/27: Luxembourgish_05112025.png
+2025-11-05 19:38:06 | DEBUG    | Processing language: Icelandic
+2025-11-05 19:38:06 | INFO     | Saved screenshot 27/27: Icelandic_05112025.png
+2025-11-05 19:38:06 | INFO     | ============================================================
+2025-11-05 19:38:06 | INFO     | SCREENSHOT GENERATION COMPLETED SUCCESSFULLY
+2025-11-05 19:38:06 | INFO     | Total screenshots saved: 27
+2025-11-05 19:38:06 | INFO     | Output folder: D:\A FULL ENGINEERING DATA\1.GenAI\DBM_TestAutomation\SPEC_001_05112025
+2025-11-05 19:38:06 | INFO     | ============================================================
+2025-11-05 19:38:10 | INFO     | Tab switched to: Quality Assurance
+2025-11-05 19:38:14 | INFO     | User clicked 'Browse' to select test artifacts folder
+2025-11-05 19:38:18 | INFO     | Test artifacts folder selected: SPEC_001_05112025
+2025-11-05 19:38:18 | DEBUG    | Full path: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/SPEC_001_05112025
+2025-11-05 19:38:20 | INFO     | ================================================================================
+2025-11-05 19:38:20 | INFO     | QUALITY VALIDATION STARTED
+2025-11-05 19:38:20 | INFO     | ================================================================================
+2025-11-05 19:38:20 | DEBUG    | Excel file: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:38:20 | DEBUG    | Folder path: D:/A FULL ENGINEERING DATA/1.GenAI/DBM_TestAutomation/SPEC_001_05112025
+2025-11-05 19:38:20 | INFO     | Loading Excel workbook...
+2025-11-05 19:38:20 | INFO     | Found 28 sheets in workbook
+2025-11-05 19:38:20 | INFO     | Found 27 screenshot files in folder
+2025-11-05 19:38:20 | INFO     | Specification ID used for validation: SPEC_001
+2025-11-05 19:38:20 | INFO     | Starting validation for each language sheet...
+2025-11-05 19:38:20 | DEBUG    | Processing sheet: English
+2025-11-05 19:38:20 | DEBUG    | Found screenshot: English_05112025.png
+2025-11-05 19:38:20 | DEBUG    | Expected text for English: ALERT: Check your parameters!...
+2025-11-05 19:38:20 | DEBUG    | Running OCR validation for English...
+2025-11-05 19:38:21 | INFO     | Validated 1: English - FAIL
+2025-11-05 19:38:21 | DEBUG    | Processing sheet: German
+2025-11-05 19:38:21 | DEBUG    | Found screenshot: German_05112025.png
+2025-11-05 19:38:21 | DEBUG    | Expected text for German: ALARM: Überprüfen Sie Ihre Parameter!...
+2025-11-05 19:38:21 | DEBUG    | Running OCR validation for German...
+2025-11-05 19:38:21 | INFO     | Validated 2: German - FAIL
+2025-11-05 19:38:21 | DEBUG    | Processing sheet: French
+2025-11-05 19:38:21 | DEBUG    | Found screenshot: French_05112025.png
+2025-11-05 19:38:21 | DEBUG    | Expected text for French: ALERTE: Vérifiez vos paramètres!...
+2025-11-05 19:38:21 | DEBUG    | Running OCR validation for French...
+2025-11-05 19:38:21 | INFO     | Validated 3: French - FAIL
+2025-11-05 19:38:21 | DEBUG    | Processing sheet: Spanish
+2025-11-05 19:38:21 | DEBUG    | Found screenshot: Spanish_05112025.png
+2025-11-05 19:38:21 | DEBUG    | Expected text for Spanish: ¡ALERTA: Verifique sus parámetros!...
+2025-11-05 19:38:21 | DEBUG    | Running OCR validation for Spanish...
+2025-11-05 19:38:21 | INFO     | Validated 4: Spanish - FAIL
+2025-11-05 19:38:21 | DEBUG    | Processing sheet: Italian
+2025-11-05 19:38:21 | DEBUG    | Found screenshot: Italian_05112025.png
+2025-11-05 19:38:21 | DEBUG    | Expected text for Italian: AVVISO: Controlla i tuoi parametri!...
+2025-11-05 19:38:21 | DEBUG    | Running OCR validation for Italian...
+2025-11-05 19:38:21 | INFO     | Validated 5: Italian - FAIL
+2025-11-05 19:38:21 | DEBUG    | Processing sheet: Portuguese
+2025-11-05 19:38:21 | DEBUG    | Found screenshot: Portuguese_05112025.png
+2025-11-05 19:38:21 | DEBUG    | Expected text for Portuguese: ALERTA: Verifique seus parâmetros!...
+2025-11-05 19:38:21 | DEBUG    | Running OCR validation for Portuguese...
+2025-11-05 19:38:22 | INFO     | Validated 6: Portuguese - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Dutch
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Dutch_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Dutch: WAARSCHUWING: Controleer uw parameters!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Dutch...
+2025-11-05 19:38:22 | INFO     | Validated 7: Dutch - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Polish
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Polish_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Polish: ALARM: Sprawdź swoje parametry!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Polish...
+2025-11-05 19:38:22 | INFO     | Validated 8: Polish - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Romanian
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Romanian_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Romanian: ALERTĂ: Verificați parametrii!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Romanian...
+2025-11-05 19:38:22 | INFO     | Validated 9: Romanian - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Czech
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Czech_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Czech: VÝSTRAHA: Zkontrolujte své parametry!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Czech...
+2025-11-05 19:38:22 | INFO     | Validated 10: Czech - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Greek
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Greek_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Greek: ΣΥΝΑΓΕΡΜΟΣ: Ελέγξτε τις παραμέτρους σας!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Greek...
+2025-11-05 19:38:22 | INFO     | Validated 11: Greek - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Hungarian
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Hungarian_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Hungarian: FIGYELEM: Ellenőrizze a paramétereket!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Hungarian...
+2025-11-05 19:38:22 | INFO     | Validated 12: Hungarian - FAIL
+2025-11-05 19:38:22 | DEBUG    | Processing sheet: Swedish
+2025-11-05 19:38:22 | DEBUG    | Found screenshot: Swedish_05112025.png
+2025-11-05 19:38:22 | DEBUG    | Expected text for Swedish: VARNING: Kontrollera dina parametrar!...
+2025-11-05 19:38:22 | DEBUG    | Running OCR validation for Swedish...
+2025-11-05 19:38:23 | INFO     | Validated 13: Swedish - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Finnish
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Finnish_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Finnish: HÄLYTYS: Tarkista parametrisi!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Finnish...
+2025-11-05 19:38:23 | INFO     | Validated 14: Finnish - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Danish
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Danish_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Danish: ADVARSEL: Tjek dine parametre!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Danish...
+2025-11-05 19:38:23 | INFO     | Validated 15: Danish - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Norwegian
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Norwegian_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Norwegian: VARSEL: Sjekk parametrene dine!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Norwegian...
+2025-11-05 19:38:23 | INFO     | Validated 16: Norwegian - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Slovak
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Slovak_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Slovak: VÝSTRAHA: Skontrolujte parametre!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Slovak...
+2025-11-05 19:38:23 | INFO     | Validated 17: Slovak - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Croatian
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Croatian_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Croatian: UPOZORENJE: Provjerite parametre!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Croatian...
+2025-11-05 19:38:23 | INFO     | Validated 18: Croatian - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Bulgarian
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Bulgarian_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Bulgarian: АЛАРМА: Проверете параметрите си!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Bulgarian...
+2025-11-05 19:38:23 | INFO     | Validated 19: Bulgarian - FAIL
+2025-11-05 19:38:23 | DEBUG    | Processing sheet: Lithuanian
+2025-11-05 19:38:23 | DEBUG    | Found screenshot: Lithuanian_05112025.png
+2025-11-05 19:38:23 | DEBUG    | Expected text for Lithuanian: ĮSPĖJIMAS: Patikrinkite parametrus!...
+2025-11-05 19:38:23 | DEBUG    | Running OCR validation for Lithuanian...
+2025-11-05 19:38:24 | INFO     | Validated 20: Lithuanian - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Slovenian
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Slovenian_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Slovenian: OPOZORILO: Preverite parametre!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Slovenian...
+2025-11-05 19:38:24 | INFO     | Validated 21: Slovenian - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Latvian
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Latvian_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Latvian: BRĪDINĀJUMS: Pārbaudiet parametrus!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Latvian...
+2025-11-05 19:38:24 | INFO     | Validated 22: Latvian - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Estonian
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Estonian_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Estonian: HOIATUS: Kontrollige oma parameetreid!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Estonian...
+2025-11-05 19:38:24 | INFO     | Validated 23: Estonian - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Irish
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Irish_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Irish: AIRDEALL: Seiceáil do pharaiméadair!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Irish...
+2025-11-05 19:38:24 | INFO     | Validated 24: Irish - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Maltese
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Maltese_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Maltese: TWISSIJA: Iċċekkja l-parametri tiegħek!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Maltese...
+2025-11-05 19:38:24 | INFO     | Validated 25: Maltese - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Luxembourgish
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Luxembourgish_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Luxembourgish: ALARM: Iwwerpréift Är Parameter!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Luxembourgish...
+2025-11-05 19:38:24 | INFO     | Validated 26: Luxembourgish - FAIL
+2025-11-05 19:38:24 | DEBUG    | Processing sheet: Icelandic
+2025-11-05 19:38:24 | DEBUG    | Found screenshot: Icelandic_05112025.png
+2025-11-05 19:38:24 | DEBUG    | Expected text for Icelandic: VIÐVÖRUN: Athugaðu færibreytur þínar!...
+2025-11-05 19:38:24 | DEBUG    | Running OCR validation for Icelandic...
+2025-11-05 19:38:25 | INFO     | Validated 27: Icelandic - FAIL
+2025-11-05 19:38:25 | INFO     | Saving validation results to Excel...
+2025-11-05 19:38:25 | INFO     | Excel file saved successfully
+2025-11-05 19:38:25 | INFO     | ================================================================================
+2025-11-05 19:38:25 | INFO     | QUALITY VALIDATION SUMMARY
+2025-11-05 19:38:25 | INFO     | Total validated: 27
+2025-11-05 19:38:25 | INFO     | Passed: 0
+2025-11-05 19:38:25 | INFO     | Failed: 27
+2025-11-05 19:38:25 | INFO     | Success rate: 0.0%
+2025-11-05 19:38:25 | INFO     | ================================================================================
+2025-11-05 19:38:34 | INFO     | Tab switched to: Test Results Viewer
+2025-11-05 19:38:36 | INFO     | User clicked 'Load/Refresh All Sheets' in Test Results Viewer
+2025-11-05 19:38:36 | INFO     | Loading results from: Tractor_Display_TestData_02112025.xlsx
+2025-11-05 19:38:36 | DEBUG    | Found 27 language sheets to load
+2025-11-05 19:38:36 | INFO     | Successfully loaded 27 language sheets in Results Viewer
